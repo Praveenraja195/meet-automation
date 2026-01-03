@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Meet Join Automation (Learning)",
+  "version": "1.0",
+  "description": "Learning automation on Google Meet",
+  "permissions": [],
+  "content_scripts": [
+    {
+      "matches": ["https://meet.google.com/*"],
+      "js": ["content.js"]
+    }
+  ]
+}
